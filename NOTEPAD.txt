@@ -1,0 +1,8 @@
+Folder	       Purpose
+assets	       Images and other static assets
+components     Reusable components like Navbar, Footer
+pages	       Home, Products, Cart, Login
+context	       CartContext and AuthContext
+data	       JSON files for products and users
+admin	       Admin dashboard and management pages
+

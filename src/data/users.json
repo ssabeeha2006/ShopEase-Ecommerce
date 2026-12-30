@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@shopease.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Sabeeha",
+    "email": "s@gmail.com",
+    "password": "1234",
+    "role": "customer"
+  }
+]
